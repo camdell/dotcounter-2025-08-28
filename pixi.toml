@@ -1,0 +1,16 @@
+[project]
+authors = ["Cameron Riddell <cameron@dutc.io>"]
+channels = ["conda-forge"]
+description = "Add a short description here"
+name = "dotcounter"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+numpy = "<2"
+scipy = ">=1.15.1,<2"
+opencv = ">=4.10.0,<5"
+matplotlib = ">=3.10.0,<4"
+python = "3.12.*"
