@@ -41,6 +41,14 @@ what are the changes between the most recent commit/snapshot and the current sta
 git diff
 ```
 
+## restore
+
+restores the state of the file to the most recent snapshot
+
+```sh
+git restore {filename/folder}
+```
+
 ## log
 
 view metadata associate with all commit/snapshots over time
